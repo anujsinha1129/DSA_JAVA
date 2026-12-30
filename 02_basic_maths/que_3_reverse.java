@@ -1,4 +1,4 @@
-public class que_02_reverse {
+public class que_3_reverse {
     public int reverseNumber(int n) {
         int rem=0;
 
@@ -11,7 +11,7 @@ public class que_02_reverse {
 
     }
     public static void main(String[] args) {
-        que_02_reverse obj = new que_02_reverse();
+        que_3_reverse obj = new que_3_reverse();
         int n = 12345;
         System.out.println("Reverse of " + n + " is: " + obj.reverseNumber(n));
     }

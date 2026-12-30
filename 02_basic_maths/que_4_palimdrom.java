@@ -1,4 +1,4 @@
-public class que_3_palimdrom {
+public class que_4_palimdrom {
      public boolean isPalindrome(int n) {
         int s=n;
         int rem=0;
@@ -15,7 +15,7 @@ public class que_3_palimdrom {
 
     }
     public static void main(String[] args) {
-        que_3_palimdrom obj = new que_3_palimdrom();
+        que_4_palimdrom obj = new que_4_palimdrom();
         int n = 12321;
         if (obj.isPalindrome(n)){
             System.out.println(n + " is a palindrome number.");

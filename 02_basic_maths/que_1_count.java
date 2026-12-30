@@ -1,4 +1,4 @@
-public class que_01_count {
+public class que_1_count {
     public int countDigit(int n) {
         if (n==0){
             return 1;
@@ -11,7 +11,7 @@ public class que_01_count {
         return a;
     }
     public static void main(String[] args) {
-        que_01_count obj = new que_01_count();
+        que_1_count obj = new que_1_count();
         int n = 12345;
         System.out.println("Number of digits in " + n + " is: " + obj.countDigit(n));
     }

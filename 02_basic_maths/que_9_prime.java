@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class que_07_prime {
+public class que_9_prime {
      public boolean isPrime(int n) {
         int a =0;
         if (n <= 1) {
@@ -20,7 +20,7 @@ public class que_07_prime {
     }
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        que_07_prime ob = new que_07_prime();
+        que_9_prime ob = new que_9_prime();
         System.out.println("enter the digit u want to check prime no.");
         int a = sc.nextInt();
         System.out.println(ob.isPrime(a));

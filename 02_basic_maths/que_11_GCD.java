@@ -1,4 +1,4 @@
-public class que_04_GCD {
+public class que_11_GCD {
     // GCD of two numbers using recursion
     //     public int GCD(int n1, int n2) {
     //     if (n2==0){
@@ -21,7 +21,7 @@ public class que_04_GCD {
 
     }
     public static void main(String[] args) {
-        que_04_GCD obj = new que_04_GCD();
+        que_11_GCD obj = new que_11_GCD();
         int n1 = 48;
         int n2 = 18;
         System.out.println("GCD of " + n1 + " and " + n2 + " is: " + obj.GCD(n1, n2));
