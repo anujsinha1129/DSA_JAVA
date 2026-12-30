@@ -1,3 +1,8 @@
+//A
+//BB
+//CCC
+//DDDD
+//EEEEE
 public class pattern_16 {
     public void pattern16(int n){
         for (int i=0;i<n;i++){
